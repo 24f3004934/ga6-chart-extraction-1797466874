@@ -1,1 +1,3 @@
-# ga6-chart-extraction-1797466874
+# GA6 Chart Extraction
+
+Automated chart extraction for TDS GA6.
